@@ -19,6 +19,7 @@ ticketsystem.report.staff.tp - Teleports to the reported player
 ticketsystem.report.staff.view - View Specfic Report
 
 //Suggestion Command
+
 ticketsystem.suggestion.staff.response - Ability to respond to suggestions
 ticketsystem.suggestion.staff.view - View Specific suggestions
 
